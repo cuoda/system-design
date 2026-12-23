@@ -64,9 +64,9 @@ public:
     cout << "Shopping Cart Invoice:\n";
     for (auto p : cart->getProducts())
     {
-      cout << p->name << " - Rs " << p->price << endl;
+      cout << p->name << " - $ " << p->price << endl;
     }
-    cout << "Total: Rs " << cart->calculateTotal() << endl;
+    cout << "Total: $ " << cart->calculateTotal() << endl;
   }
 };
 
